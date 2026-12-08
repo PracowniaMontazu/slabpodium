@@ -11,7 +11,7 @@
 
 <style>
 @font-face{font-family:Satoshi;src:url(assets/fonts/66ec6c430f277e2910ccadc4_Satoshi-Variable.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{--bg:#efefef;--bg2:#e6e3de;--fg:#151515;--mut:#5c544a;--acc:#e28e2a;--line:rgba(21,21,21,.13)}
+:root{--bg:#efefef;--bg2:#e6e3de;--fg:#151515;--mut:#151515;--acc:#151515;--line:rgba(21,21,21,.13)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--fg);font:400 17px/1.55 Satoshi,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -24,18 +24,18 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 nav{display:flex;gap:22px;align-items:center;font-size:15px}
 nav a{text-decoration:none;color:var(--mut)} nav a:hover{color:var(--fg)}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--fg);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:16px 28px;font-size:17px;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);background:var(--acc);box-shadow:0 10px 30px rgba(226,142,42,.25)}
+.btn:hover{transform:translateY(-2px);background:var(--acc);box-shadow:0 10px 30px rgba(21,21,21,.18)}
 .btn.small{padding:9px 16px;font-size:14px}
 .btn.off{background:transparent;color:var(--fg);border:1px solid var(--line)}
 /* HERO */
 .hero{min-height:100svh;display:grid;align-items:center;padding:88px 0 40px}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .tag{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
-h1{font-size:clamp(40px,6.2vw,80px);line-height:1;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6.2vw,80px);line-height:1;font-weight:900;letter-spacing:-.02em}
 h1 em{font-style:normal;color:var(--acc)}
 .lead{font-size:clamp(18px,1.6vw,21px);color:var(--mut);margin:22px 0 30px;max-width:30ch}
 .kup{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
-.cena{font-size:30px;font-weight:800} .cena small{font-size:16px;font-weight:500;color:var(--mut)}
+.cena{font-size:30px;font-weight:900} .cena small{font-size:16px;font-weight:500;color:var(--mut)}
 .cena-info{display:block;width:100%;font-size:14px;color:var(--mut)}
 .plusy{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
 .plusy li{font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
@@ -45,7 +45,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .foto .ai{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(255,255,255,.65)}
 /* JAK DZIALA (scrollytelling) */
 #jak-dziala{padding:90px 0;border-top:1px solid var(--line);background:var(--bg2)}
-h2{font-size:clamp(30px,4vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.01em;margin-bottom:12px}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.05;font-weight:900;letter-spacing:-.01em;margin-bottom:12px}
 .sub{color:var(--mut);margin-bottom:48px;max-width:46ch}
 .scrolly{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .stage{position:sticky;top:110px;aspect-ratio:1/1;border-radius:24px;overflow:hidden;background:#d9d6d0}
@@ -91,6 +91,39 @@ footer nav{gap:18px}
 .intro .lead{margin:20px auto 28px;max-width:52ch;font-size:19px}
 .intro .kup{justify-content:center} .intro .cena-info{text-align:center}
 .btn{border-radius:10px}
+.intro{max-width:900px}
+.intro h1{font-size:clamp(40px,6vw,76px);text-wrap:balance}
+.intro h1 span{display:block}
+.intro .lead{max-width:46ch;text-wrap:balance;line-height:1.5}
+/* uklad: tekst po lewej, produkt po prawej; font Tommy z podgladu (licencja PERSONAL USE, patrz README) */
+.hero{padding:108px 0 0}
+.hero .wrap.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;max-width:1180px;text-align:left}
+.intro h1{font-family:Tommy,Satoshi,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(40px,5vw,68px);line-height:1.02;letter-spacing:0;text-wrap:wrap}
+.intro .lead{font-family:Tommy,Satoshi,sans-serif;font-weight:500;margin:26px 0 32px;max-width:32ch;font-size:20px;text-wrap:pretty}
+.intro .kup{justify-content:flex-start}
+h2{font-family:Tommy,Satoshi,sans-serif;font-weight:900!important;text-transform:uppercase;letter-spacing:0!important}
+.intro h1{font-size:clamp(32px,4.3vw,58px);line-height:1.12}
+.intro h1 span{white-space:nowrap}
+.intro h1 mark{color:inherit;background:linear-gradient(transparent 64%,#8fe0b0 64%,#8fe0b0 94%,transparent 94%);padding:0 .06em}
+.intro .lead{margin:20px 0 28px;max-width:34ch}
+.cechy{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:540px}
+.cechy li{background:#fff;border-radius:14px;padding:16px 14px;font-family:Tommy,Satoshi,sans-serif;text-align:left}
+.cechy svg{width:26px;height:26px;color:#1d8a55;display:block;margin-bottom:12px}
+.cechy b{display:block;font-weight:900;font-size:17px;line-height:1.2;text-transform:uppercase}
+.cechy span{display:block;font-weight:500;font-size:13px;line-height:1.35;margin-top:3px}
+@media (max-width:900px){.intro .lead{margin:16px auto 22px} .cechy{margin:0 auto 24px;gap:8px} .cechy li{padding:12px 8px;text-align:center} .cechy svg{margin:0 auto 8px} .cechy b{font-size:13px} .cechy span{font-size:11px} .intro h1{font-size:clamp(28px,8vw,52px)}}
+.znak{display:inline-flex;align-items:center;gap:11px;font-family:Tommy,Satoshi,sans-serif;font-weight:900;font-size:28px;line-height:1;text-transform:uppercase;color:var(--fg)}
+.znak svg{width:28px;height:38px;flex:none}
+header a{text-decoration:none}
+header nav a{font-family:Tommy,Satoshi,sans-serif;font-weight:900;text-transform:uppercase;font-size:14px}
+@media (max-width:600px){.znak{font-size:19px;gap:8px} .znak svg{width:20px;height:27px} header nav a.btn.small{font-size:11px;padding:9px 11px}}
+.wkrotce{font-family:Tommy,Satoshi,sans-serif;text-transform:uppercase;letter-spacing:.02em;border-radius:10px!important;}
+.zdjecie{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1}
+.zdjecie img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.zdjecie figcaption{position:absolute;right:12px;bottom:8px;font-size:11px;color:#fff}
+@media (max-width:900px){.hero{padding-top:92px} .hero .wrap.intro{grid-template-columns:1fr;gap:28px;text-align:center} .intro .lead{margin:18px auto 24px} .intro .kup{justify-content:center}}
+.wkrotce{display:inline-flex;align-items:center;gap:10px;background:var(--fg);color:#fff;border-radius:999px;padding:13px 24px;font-weight:700;font-size:16px}
+.wkrotce i{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.18)}
 .banner{margin-top:56px;border-radius:14px;overflow:hidden;position:relative}
 .banner img{width:100%;height:min(78vh,760px);object-fit:cover;object-position:50% 55%}
 .banner figcaption{position:absolute;right:14px;bottom:10px;font-size:12px;color:rgba(255,255,255,.7)}
@@ -104,16 +137,17 @@ footer nav{gap:18px}
 @media (max-width:900px){.kolumny{grid-template-columns:1fr} .banner img{height:52vh} .hero{padding-top:96px}}
 </style></head>
 <body>
-<header><div class="wrap"><a href="#" aria-label="SlabPodium – początek"><svg class="logo" viewBox="0 0 170 28" aria-label="SlabPodium" role="img"><rect x="2" y="3" width="9" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M0 22h13v4H0z" fill="currentColor"/><text x="22" y="20" font-family="Satoshi, sans-serif" font-size="19" font-weight="700" fill="currentColor">SlabPodium</text></svg></a>
+<header><div class="wrap"><a href="#" aria-label="SlabPodium – początek"><span class="znak"><svg viewBox="0 0 22 30" aria-hidden="true"><rect x="4" y="1.8" width="14" height="19.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="3"/><rect x="0" y="24" width="22" height="6" rx="1.5" fill="#1d8a55"/></svg>SlabPodium</span></a>
 <nav><a class="hide-m" href="#jak-dziala">Jak działa</a><a class="hide-m" href="#faq">FAQ</a><a class="btn small off" href="#kiedy">Przedsprzedaż wkrótce</a></nav></div></header>
 
 <main>
 <section class="hero"><div class="wrap intro">
-  <h1>Twój slab i jego aktualna cena.</h1>
-  <p class="lead">Stojak z ekranem e-ink. Co noc sam sprawdza, ile jest warta Twoja karta, i pokazuje to na ekranie – z prawdziwych sprzedaży, bez abonamentu.</p>
-  <div class="kup"><a class="btn off" href="#kiedy">Przedsprzedaż wkrótce</a><span class="cena-info">Przedsprzedaż z ceną dla pierwszych osób ruszy w grudniu.</span></div>
+  <div><h1><span>Ile dziś jest wart</span><span><mark>twój slab?</mark></span></h1>
+  <p class="lead">Stojak na slab z ekranem, który co noc pokazuje aktualną cenę.</p>
+  <ul class="cechy"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 11v2M6 10.5v3M9.5 10.5v3M13 10.5v3"/></svg><b>Kilka miesięcy</b><span>na jednym ładowaniu</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.5 4.5L20 16M20 20v-4h-4"/></svg><b>Co noc</b><span>nowa cena, sama</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.8 5.8l12.4 12.4"/></svg><b>0 zł</b><span>abonamentu</span></li></ul>
+  <div class="kup"><span class="wkrotce">Przedsprzedaż w grudniu</span></div></div>
+ <figure class="zdjecie"><img src="assets/img/p-glowne.jpg" alt="SlabPod ze slabem Charizard ex PSA 10"><figcaption>Wizualizacja · zdjęcia prototypu wkrótce</figcaption></figure>
  </div>
- <figure class="banner wrap"><img src="assets/img/p-glowne.jpg" alt="SlabPod ze slabem Charizard ex PSA 10"><figcaption>Wizualizacja · zdjęcia prototypu wkrótce</figcaption></figure>
 </section>
 
 <section id="jak-dziala"><div class="wrap">
